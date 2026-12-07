@@ -43,5 +43,14 @@
     "genre": "Romance de Aventura",
     "cover": "books/pg-5097/cover.webp",
     "url": "obras/pg-5097.html"
+  },
+  {
+    "slug": "pg-99001",
+    "title": "Fique Seguro, Um guia de segurança digital para Leigos",
+    "author": "iAtech Research",
+    "badge": "Segurança Digital",
+    "genre": "Ciêntífico Didático",
+    "cover": "books/pg-99001/cover.webp",
+    "url": "obras/pg-99001.html"
   }
 ]

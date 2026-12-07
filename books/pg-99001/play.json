@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "contextId": "pg:99001",
+  "title": "Fique Seguro, Um guia de segurança digital para Leigos",
+  "author": "iAtech Research",
+  "languageSrc": "pt",
+  "languageTgt": "pt",
+  "packVersion": 1,
+  "cover": "cover.webp"
+}
