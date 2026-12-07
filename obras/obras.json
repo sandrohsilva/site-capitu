@@ -97,5 +97,14 @@
     "genre": "Negócios",
     "cover": "books/pg-99006/cover.webp",
     "url": "obras/pg-99006.html"
+  },
+  {
+    "slug": "pg-99007",
+    "title": "Inteligência Artificial para Pequenos Negócios",
+    "author": "iATech Research",
+    "badge": "Literatura Brasileira",
+    "genre": "Empreendedorismo",
+    "cover": "books/pg-99007/cover.webp",
+    "url": "obras/pg-99007.html"
   }
 ]
