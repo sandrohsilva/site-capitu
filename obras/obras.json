@@ -106,5 +106,14 @@
     "genre": "Empreendedorismo",
     "cover": "books/pg-99007/cover.webp",
     "url": "obras/pg-99007.html"
+  },
+  {
+    "slug": "pg-99008",
+    "title": "Empreender com Pouco Dinheiro",
+    "author": "iATech Reserarch",
+    "badge": "Literatura Brasileira",
+    "genre": "Romance Clássico",
+    "cover": "books/pg-99008/cover.webp",
+    "url": "obras/pg-99008.html"
   }
 ]
