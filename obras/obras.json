@@ -70,5 +70,14 @@
     "genre": "Emprego",
     "cover": "books/pg-99003/cover.webp",
     "url": "obras/pg-99003.html"
+  },
+  {
+    "slug": "pg-99004",
+    "title": "IA Agêntica na Prática",
+    "author": "iATech Research",
+    "badge": "Literatura Brasileira",
+    "genre": "Inteligência Artificial",
+    "cover": "books/pg-99004/cover.webp",
+    "url": "obras/pg-99004.html"
   }
 ]
