@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "contextId": "pg:99005",
+  "title": "Dicionário de iA",
+  "author": "iATech Research",
+  "languageSrc": "pt",
+  "languageTgt": "pt",
+  "packVersion": 1,
+  "cover": "cover.webp"
+}
