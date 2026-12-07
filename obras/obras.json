@@ -52,5 +52,14 @@
     "genre": "Ciêntífico Didático",
     "cover": "books/pg-99001/cover.webp",
     "url": "obras/pg-99001.html"
+  },
+  {
+    "slug": "pg-99002",
+    "title": "O que é a Inteligência Artificial",
+    "author": "iATech Research",
+    "badge": "Literatura Brasileira",
+    "genre": "Ingeligência Artificial",
+    "cover": "books/pg-99002/cover.webp",
+    "url": "obras/pg-99002.html"
   }
 ]
