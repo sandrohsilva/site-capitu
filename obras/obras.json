@@ -115,5 +115,23 @@
     "genre": "Romance Clássico",
     "cover": "books/pg-99008/cover.webp",
     "url": "obras/pg-99008.html"
+  },
+  {
+    "slug": "pg-99009",
+    "title": "Elara, uma aventura",
+    "author": "Sandro H.Silva",
+    "badge": "Literatura Brasileira",
+    "genre": "Ficção",
+    "cover": "books/pg-99009/cover.webp",
+    "url": "obras/pg-99009.html"
+  },
+  {
+    "slug": "pg-99010",
+    "title": "Investir com Método",
+    "author": "iATech Research",
+    "badge": "Literatura Brasileira",
+    "genre": "Didático",
+    "cover": "books/pg-99010/cover.webp",
+    "url": "obras/pg-99010.html"
   }
 ]
