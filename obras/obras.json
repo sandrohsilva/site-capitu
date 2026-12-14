@@ -133,5 +133,14 @@
     "genre": "Didático",
     "cover": "books/pg-99010/cover.webp",
     "url": "obras/pg-99010.html"
+  },
+  {
+    "slug": "pg-99011",
+    "title": "Orgulho e Preconceito  em Português",
+    "author": "Jane Austen",
+    "badge": "Literatura Brasileira",
+    "genre": "Romance",
+    "cover": "books/pg-99011/cover.webp",
+    "url": "obras/pg-99011.html"
   }
 ]
