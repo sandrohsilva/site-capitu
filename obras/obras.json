@@ -142,5 +142,14 @@
     "genre": "Romance",
     "cover": "books/pg-99011/cover.webp",
     "url": "obras/pg-99011.html"
+  },
+  {
+    "slug": "pg-99012",
+    "title": "The Little Prince",
+    "author": "Antoine de Saint-Exupéry",
+    "badge": "Literatura Inglesa / Mundial",
+    "genre": "Classico",
+    "cover": "books/pg-99012/cover.webp",
+    "url": "obras/pg-99012.html"
   }
 ]

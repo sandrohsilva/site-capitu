@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "contextId": "pg:99012",
+  "title": "The Little Prince",
+  "author": "Antoine de Saint-Exupéry",
+  "languageSrc": "en",
+  "languageTgt": "pt",
+  "packVersion": 1,
+  "cover": "cover.webp"
+}
