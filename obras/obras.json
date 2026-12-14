@@ -151,5 +151,14 @@
     "genre": "Classico",
     "cover": "books/pg-99012/cover.webp",
     "url": "obras/pg-99012.html"
+  },
+  {
+    "slug": "pg-99013",
+    "title": "O Pequeno Príncipe (em português)",
+    "author": "Antoine de Saint-Exupéry",
+    "badge": "Literatura Brasileira",
+    "genre": "InfantoJuvenil",
+    "cover": "books/pg-99013/cover.webp",
+    "url": "obras/pg-99013.html"
   }
 ]
