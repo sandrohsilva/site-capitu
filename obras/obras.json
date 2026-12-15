@@ -160,5 +160,14 @@
     "genre": "InfantoJuvenil",
     "cover": "books/pg-99013/cover.webp",
     "url": "obras/pg-99013.html"
+  },
+  {
+    "slug": "pg-99014",
+    "title": "Influencer - Como se tornar um influencer de sucesso",
+    "author": "SHS",
+    "badge": "Literatura Brasileira",
+    "genre": "Didático",
+    "cover": "books/pg-99014/cover.webp",
+    "url": "obras/pg-99014.html"
   }
 ]
