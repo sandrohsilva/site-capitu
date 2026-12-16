@@ -169,5 +169,14 @@
     "genre": "Didático",
     "cover": "books/pg-99014/cover.webp",
     "url": "obras/pg-99014.html"
+  },
+  {
+    "slug": "pg-99015",
+    "title": "Planejamento e Gestão de Projetos Engenharia e Obras",
+    "author": "iAtech Research",
+    "badge": "Literatura Brasileira",
+    "genre": "Didático",
+    "cover": "books/pg-99015/cover.webp",
+    "url": "obras/pg-99015.html"
   }
 ]
