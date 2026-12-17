@@ -178,5 +178,14 @@
     "genre": "Didático",
     "cover": "books/pg-99015/cover.webp",
     "url": "obras/pg-99015.html"
+  },
+  {
+    "slug": "pg-99016",
+    "title": "O Sétimo",
+    "author": "SHS",
+    "badge": "Literatura Brasileira",
+    "genre": "Romantasia",
+    "cover": "books/pg-99016/cover.webp",
+    "url": "obras/pg-99016.html"
   }
 ]
