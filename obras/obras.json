@@ -196,5 +196,14 @@
     "genre": "Didatico",
     "cover": "books/pg-99017/cover.webp",
     "url": "obras/pg-99017.html"
+  },
+  {
+    "slug": "pg-99018",
+    "title": "Alice no país das Maravilhas",
+    "author": "Lewis Carrol",
+    "badge": "Literatura Brasileira",
+    "genre": "Romance Clássico",
+    "cover": "books/pg-99018/cover.webp",
+    "url": "obras/pg-99018.html"
   }
 ]
